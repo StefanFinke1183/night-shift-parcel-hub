@@ -1,3 +1,312 @@
 [gd_scene format=3 uid="uid://bs1swvmm1y1o7"]
 
-[node name="Node2D" type="Node2D" unique_id=1422814896]
+[ext_resource type="Script" path="res://SortingStation.cs" id="1_station"]
+
+[node name="SortingStation" type="Control" unique_id=1422814896]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_station")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 960.0
+offset_bottom = 600.0
+mouse_filter = 2
+color = Color(0.0627, 0.0980, 0.1373, 1)
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 40.0
+offset_right = 912.0
+offset_bottom = 90.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.9490, 0.9608, 0.9647, 1)
+theme_override_font_sizes/font_size = 36
+text = "Night Shift at the Parcel Hub"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Station" type="Label" parent="."]
+layout_mode = 0
+offset_left = 49.0
+offset_top = 92.0
+offset_right = 912.0
+offset_bottom = 122.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.6824, 0.7490, 0.8000, 1)
+theme_override_font_sizes/font_size = 20
+text = "Sortierstation"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Divider" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 140.0
+offset_right = 912.0
+offset_bottom = 142.0
+mouse_filter = 2
+color = Color(0.2039, 0.2745, 0.3451, 1)
+
+[node name="LeftChute" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 216.0
+offset_right = 268.0
+offset_bottom = 432.0
+mouse_filter = 2
+color = Color(0.1373, 0.2118, 0.2784, 1)
+
+[node name="RightChute" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 692.0
+offset_top = 216.0
+offset_right = 912.0
+offset_bottom = 432.0
+mouse_filter = 2
+color = Color(0.1373, 0.2118, 0.2784, 1)
+
+[node name="LeftStripe" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 216.0
+offset_right = 268.0
+offset_bottom = 221.0
+mouse_filter = 2
+color = Color(0.4235, 0.8039, 0.8863, 1)
+
+[node name="RightStripe" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 692.0
+offset_top = 216.0
+offset_right = 912.0
+offset_bottom = 221.0
+mouse_filter = 2
+color = Color(0.9725, 0.8118, 0.5294, 1)
+
+[node name="LeftArrow" type="Label" parent="."]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 259.0
+offset_right = 268.0
+offset_bottom = 330.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.4235, 0.8039, 0.8863, 1)
+theme_override_font_sizes/font_size = 54
+text = "←"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RightArrow" type="Label" parent="."]
+layout_mode = 0
+offset_left = 692.0
+offset_top = 259.0
+offset_right = 912.0
+offset_bottom = 330.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.9725, 0.8118, 0.5294, 1)
+theme_override_font_sizes/font_size = 54
+text = "→"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LeftChuteLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 331.0
+offset_right = 268.0
+offset_bottom = 372.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.9490, 0.9608, 0.9647, 1)
+theme_override_font_sizes/font_size = 21
+text = "Abwurf links"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RightChuteLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 692.0
+offset_top = 331.0
+offset_right = 912.0
+offset_bottom = 372.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.9490, 0.9608, 0.9647, 1)
+theme_override_font_sizes/font_size = 21
+text = "Abwurf rechts"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Belt" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 268.0
+offset_top = 267.0
+offset_right = 692.0
+offset_bottom = 399.0
+mouse_filter = 2
+color = Color(0.2000, 0.2824, 0.3451, 1)
+
+[node name="BeltTopRail" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 268.0
+offset_top = 267.0
+offset_right = 692.0
+offset_bottom = 276.0
+mouse_filter = 2
+color = Color(0.3294, 0.4235, 0.4824, 1)
+
+[node name="BeltBottomRail" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 268.0
+offset_top = 390.0
+offset_right = 692.0
+offset_bottom = 399.0
+mouse_filter = 2
+color = Color(0.3294, 0.4235, 0.4824, 1)
+
+[node name="LeftBeltSeam" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 322.0
+offset_top = 276.0
+offset_right = 325.0
+offset_bottom = 390.0
+mouse_filter = 2
+color = Color(0.2549, 0.3490, 0.4078, 1)
+
+[node name="RightBeltSeam" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 635.0
+offset_top = 276.0
+offset_right = 638.0
+offset_bottom = 390.0
+mouse_filter = 2
+color = Color(0.2549, 0.3490, 0.4078, 1)
+
+[node name="ParcelShadow" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 365.0
+offset_top = 222.0
+offset_right = 605.0
+offset_bottom = 393.0
+mouse_filter = 2
+color = Color(0.0627, 0.0980, 0.1373, 1)
+
+[node name="Parcel" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 360.0
+offset_top = 212.0
+offset_right = 600.0
+offset_bottom = 382.0
+mouse_filter = 2
+color = Color(0.7176, 0.4824, 0.2706, 1)
+
+[node name="Tape" type="ColorRect" parent="Parcel"]
+layout_mode = 0
+offset_left = 107.0
+offset_top = 0.0
+offset_right = 133.0
+offset_bottom = 170.0
+mouse_filter = 2
+color = Color(0.8510, 0.6392, 0.4157, 1)
+
+[node name="ShippingLabel" type="ColorRect" parent="Parcel"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 34.0
+offset_right = 218.0
+offset_bottom = 136.0
+mouse_filter = 2
+color = Color(0.9686, 0.9373, 0.8588, 1)
+
+[node name="ParcelNumber" type="Label" parent="Parcel"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 39.0
+offset_right = 218.0
+offset_bottom = 72.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.3059, 0.2745, 0.2353, 1)
+theme_override_font_sizes/font_size = 17
+text = "Paket 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Destination" type="Label" parent="Parcel"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 70.0
+offset_right = 218.0
+offset_bottom = 128.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.0980, 0.1490, 0.2000, 1)
+theme_override_font_sizes/font_size = 34
+text = "← Links"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Instruction" type="Label" parent="."]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 448.0
+offset_right = 912.0
+offset_bottom = 484.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.9490, 0.9608, 0.9647, 1)
+theme_override_font_sizes/font_size = 23
+text = "Mit ← oder → sortieren"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScoreBar" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 509.0
+offset_right = 912.0
+offset_bottom = 560.0
+mouse_filter = 2
+color = Color(0.1059, 0.1608, 0.2196, 1)
+
+[node name="CorrectCount" type="Label" parent="."]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 509.0
+offset_right = 298.0
+offset_bottom = 560.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.6353, 0.8902, 0.7333, 1)
+theme_override_font_sizes/font_size = 21
+text = "Korrekt  0"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Feedback" type="Label" parent="."]
+layout_mode = 0
+offset_left = 280.0
+offset_top = 509.0
+offset_right = 680.0
+offset_bottom = 560.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.9490, 0.9608, 0.9647, 1)
+theme_override_font_sizes/font_size = 19
+text = ""
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="IncorrectCount" type="Label" parent="."]
+layout_mode = 0
+offset_left = 662.0
+offset_top = 509.0
+offset_right = 892.0
+offset_bottom = 560.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1.0000, 0.7255, 0.6784, 1)
+theme_override_font_sizes/font_size = 21
+text = "Falsch  0"
+horizontal_alignment = 2
+vertical_alignment = 1
